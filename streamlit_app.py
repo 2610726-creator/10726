@@ -1,3 +1,4 @@
+import streamlit as st
 
 height = st.number_input('키:', step=1)
 
